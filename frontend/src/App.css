@@ -1,0 +1,79 @@
+/* Container root */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem; /* responsive horizontal padding */
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb; /* soft light background */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logos */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms ease-in-out, transform 300ms ease-in-out;
+  cursor: pointer;
+  user-select: none;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 8px #646cffaa);
+  transform: scale(1.05);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 8px #61dafbaa);
+}
+
+/* Spin animation for React logo */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Card styling */
+.card {
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+  max-width: 400px;
+  margin: 2rem auto;
+  transition: box-shadow 0.3s ease;
+}
+.card:hover {
+  box-shadow: 0 20px 36px rgba(0, 0, 0, 0.18);
+}
+
+/* Read-the-docs text */
+.read-the-docs {
+  color: #666666;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  #root {
+    padding: 1rem;
+  }
+  .card {
+    padding: 1.5rem;
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+  .logo {
+    height: 5em;
+    padding: 1rem;
+  }
+}
